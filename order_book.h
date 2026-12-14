@@ -48,6 +48,7 @@ struct Order {
 using Level = std::list<Order>;
 
 class OrderBook {
+public: // TODO: for debugging purposes, return to private leter
     // Actual order storage.
     std::vector<Level> levels_;
 
@@ -74,6 +75,9 @@ class OrderBook {
      */
     std::vector<i64> bid_prices_;
     std::vector<i64> ask_prices_;
+
+private:
+    size iter;
 
 public:
     void add(const Order& o);
